@@ -1,0 +1,5 @@
+{
+  "name": "React Electrical Engineering Calculator",
+  "description": "A complete, responsive web application for Electrical Engineering Calculations. It performs calculations for Power, Current, Voltage, Energy, and Cost with real-time updates, data visualization, and export options. It is also a PWA, ready for offline use.",
+  "requestFramePermissions": []
+}
